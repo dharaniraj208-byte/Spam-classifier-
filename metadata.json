@@ -1,0 +1,6 @@
+{
+  "name": "Spam Classifier Lab",
+  "description": "Interactive Milestone 2 spam classifier explorer, confusion matrix lab, and pre-submission notebook checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
